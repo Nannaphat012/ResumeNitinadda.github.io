@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Nitinadda Phon-inhom</title>
+    <!-- Link Google Font: Prompt -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-color: #ffeef5;
+            --card-bg: #ffffff;
+            --primary-color: #ff7eb6;
+            --text-dark: #4a4a4a;
+            --text-light: #777777;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            font-family: 'Prompt', sans-serif;
+            color: var(--text-dark);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .resume-card {
+            background-color: var(--card-bg);
+            width: 100%;
+            max-width: 800px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(255, 126, 182, 0.15);
+            overflow: hidden;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        /* ส่วนหัว / โปรไฟล์ */
+        .header-section {
+            background-color: var(--primary-color);
+            color: white;
+            width: 100%;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header-section h1 {
+            margin: 0;
+            font-size: 1.8rem;
+            letter-spacing: 1px;
+        }
+
+        .header-section p {
+            margin: 10px 0 0;
+            font-weight: 300;
+            opacity: 0.9;
+        }
+
+        /* การจัดเลย์เอาต์เนื้อหา */
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            width: 100%;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .section {
+            margin-bottom: 25px;
+            padding: 15px;
+        }
+
+        h3 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--bg-color);
+            padding-bottom: 5px;
+            margin-top: 0;
+            font-size: 1.2rem;
+        }
+
+        .info-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .info-list li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .info-list li strong {
+            width: 100px;
+            color: var(--text-light);
+            font-weight: 400;
+        }
+
+        /* ตกแต่งส่วน Skills & Hobbies */
+        .badge-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .badge {
+            background-color: #fff0f6;
+            border: 1px solid var(--primary-color);
+            color: var(--primary-color);
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.9rem;
+        }
+
+        .hobby-item {
+            display: inline-block;
+            margin-right: 15px;
+            color: var(--text-dark);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-card">
+        <!-- Header -->
+        <div class="header-section">
+            <h1>นางสาวนิตินัดดา ผลอินหอม</h1>
+            <p>รหัสนักศึกษา 6757100053 | สาขาการสอนภาษาจีน คณะครุศาสตร์</p>
+        </div>
+
+        <div class="content">
+            <!-- Left Column -->
+            <div class="left-col">
+                <div class="section">
+                    <h3>Personal Info</h3>
+                    <ul class="info-list">
+                        <li><strong>อายุ:</strong> 20 ปี</li>
+                        <li><strong>วันเกิด:</strong> 1 มกราคม 2005</li>
+                        <li><strong>สัญชาติ:</strong> ไทย</li>
+                        <li><strong>เพศ:</strong> หญิง</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h3>Contact</h3>
+                    <ul class="info-list">
+                        <li><strong>Instagram:</strong> np11111</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h3>Hobbies</h3>
+                    <span class="hobby-item">🎵 ฟังเพลง</span>
+                    <span class="hobby-item">📺 ดูซีรีย์</span>
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="right-col">
+                <div class="section">
+                    <h3>About Me</h3>
+                    <p>เป็นคนชอบเรียนรู้สิ่งใหม่ สนใจด้านภาษาและการสื่อสาร มีความสนใจเป็นพิเศษเกี่ยวกับภาษาจีนและวัฒนธรรมจีน</p>
+                </div>
+
+                <div class="section">
+                    <h3>Education</h3>
+                    <p><strong>โรงเรียนบริหารเสน่ห์เจ้าหญิง</strong></p>
+                </div>
+
+                <div class="section">
+                    <h3>Skills</h3>
+                    <div class="badge-container">
+                        <div class="badge">สื่อสารภาษาจีน</div>
+                        <div class="badge">Canva</div>
+                        <div class="badge">Microsoft Word</div>
+                        <div class="badge">Microsoft Excel</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
